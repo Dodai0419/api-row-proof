@@ -1,0 +1,8 @@
+{
+  "name": "api-row-proof",
+  "description": "Check five API catalog fields against the public-apis entry rules before submitting a row.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Dodai0419"
+  }
+}

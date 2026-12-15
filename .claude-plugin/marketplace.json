@@ -1,0 +1,13 @@
+{
+  "name": "api-row-proof",
+  "owner": {
+    "name": "Dodai0419"
+  },
+  "plugins": [
+    {
+      "name": "api-row-proof",
+      "source": "./",
+      "description": "Check five API catalog fields against the public-apis entry rules before submitting a row."
+    }
+  ]
+}

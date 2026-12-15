@@ -1,0 +1,13 @@
+{
+  "name": "api-row-proof",
+  "plugins": [
+    {
+      "name": "api-row-proof",
+      "category": "Coding",
+      "source": {
+        "source": "local",
+        "path": "./"
+      }
+    }
+  ]
+}

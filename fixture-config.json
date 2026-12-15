@@ -1,0 +1,7 @@
+{
+  "name": "api-row-proof",
+  "repo": "public-apis/public-apis",
+  "commit": "b1ac4b9bf2c238d90c75fd59a1967a019d92ea65",
+  "sourcefile": "format.py",
+  "tool": "entry.py"
+}
