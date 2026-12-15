@@ -1,5 +1,7 @@
 # api-row-proof
 
+[![CI](https://github.com/Dodai0419/api-row-proof/actions/workflows/ci.yml/badge.svg)](https://github.com/Dodai0419/api-row-proof/actions/workflows/ci.yml)
+
 **Check five API catalog fields against the public-apis entry rules before submitting a row.**
 
 ![Actual offline demo output](output.svg)
